@@ -1,0 +1,12 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object","additionalProperties":false,
+  "required":["kind","ref","to","donor","reason"],
+  "properties":{
+    "kind":{"type":"string","enum":["rename","material","reject"]},
+    "ref":{"type":"string","pattern":"^[A-Z]{1,8}[1-9][0-9]{0,5}$"},
+    "to":{"type":"string","pattern":"^([A-Z]{1,8}[1-9][0-9]{0,10})?$"},
+    "donor":{"type":"string","pattern":"^([A-Z]{1,8}[1-9][0-9]{0,5})?$"},
+    "reason":{"type":"string","minLength":2,"maxLength":480}
+  }
+}
