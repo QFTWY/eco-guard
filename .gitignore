@@ -1,0 +1,15 @@
+node_modules/
+.env*
+runs/
+private/
+*.log
+*.eprj3
+*.esch2
+*.epcb2
+*.epan2
+*.ecfg
+*.zip
+*.xlsx
+*.csv
+*.bak
+__pycache__/
