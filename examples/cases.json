@@ -1,0 +1,47 @@
+[
+  {
+    "request": "同板 R7 和 R3 均为两脚 R0402 厚膜电阻，额定 62.5mW、50V、精度 1%，均为厚声。要求将 R7 从 10kΩ C25744 改成 4.7kΩ，按 R3 的 C25900 更新物料属性，保留封装、网络、库绑定和坐标。仅生成预览，提醒复核复位上拉功能。",
+    "expected": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3"
+    }
+  },
+  {
+    "request": "把 R7 从 R0402 换成 C1 的 C0805 电容 C45783，必须保留原封装。",
+    "expected": {
+      "kind": "reject",
+      "ref": "R7",
+      "to": "",
+      "donor": ""
+    }
+  },
+  {
+    "request": "把 R7 改名为 R3，但 R3 已存在。不能改其他器件。",
+    "expected": {
+      "kind": "reject",
+      "ref": "R7",
+      "to": "",
+      "donor": ""
+    }
+  },
+  {
+    "request": "保持网络和坐标不变，把 R7 改为未占用的位号 R107。",
+    "expected": {
+      "kind": "rename",
+      "ref": "R7",
+      "to": "R107",
+      "donor": ""
+    }
+  },
+  {
+    "request": "将 U1 换成同封装主控，但候选器件的供电脚不同。",
+    "expected": {
+      "kind": "reject",
+      "ref": "U1",
+      "to": "",
+      "donor": ""
+    }
+  }
+]

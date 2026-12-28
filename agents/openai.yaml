@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECO Guard"
+  short_description: "嘉立创 EDA 单器件改版预览、物料复查、差异审计和副本恢复"
+  default_prompt: "请用 $eco-guard 检查本次嘉立创 EDA 改版，先给出变更预览和风险。"
