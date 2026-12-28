@@ -5,12 +5,18 @@ import {doctor} from './lib/client.mjs'
 import {execute} from './lib/run.mjs'
 import {bench,infer} from './lib/model.mjs'
 import {fetchBadge} from './lib/sample.mjs'
+import {compareSpec} from './lib/spec.mjs'
 const {values:v,positionals:[cmd]}=parseArgs({allowPositionals:true,options:{
- ...Object.fromEntries('project intent out run approve dest text driver fixture'.split(' ').map(k=>[k,{type:'string'}])),
+ ...Object.fromEntries('project intent out run approve dest text driver fixture spec'.split(' ').map(k=>[k,{type:'string'}])),
  gui:{type:'boolean'},help:{type:'boolean'}
 }})
 try{
  if(cmd==='doctor')console.log(doctor())
+ else if(cmd==='compare'){
+   const r=compareSpec(read(v.spec))
+   console.log(JSON.stringify(r,null,2))
+   if(r.status==='BLOCKED')process.exitCode=2
+ }
  else if(cmd==='fetch')console.log(await fetchBadge(v.dest))
  else if(cmd==='verify')console.log('OK files',verify(v.run))
  else if(cmd==='restore')console.log('RESTORED SHA256',restore(v.run,v.dest))
@@ -27,6 +33,7 @@ try{
    if(r.status==='BLOCKED')process.exitCode=2
  }else{
    console.log('ECO Guard 0.1.0\n  doctor | fetch | demo [--fixture rename] | bench [--driver api]\n  propose --text "需求" | inventory --project FILE\n  preview --project FILE --intent FILE\n  apply --project FILE --run PREVIEW_DIR --approve HASH\n  verify --run DIR | restore --run DIR --dest NEW_DIR\n  可选 --gui 及 --out DIR')
+   console.log('  compare --spec FILE | bench --driver batch')
    if(cmd&&!v.help)process.exitCode=1
  }
 }catch(e){console.error(e.message);process.exitCode=1}
