@@ -1,0 +1,74 @@
+{
+  "01-material": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:14:46.924Z",
+    "finished": "2026-12-28T05:16:26.459Z",
+    "status": "VERIFIED",
+    "reason": null,
+    "release": "HOLD",
+    "attempted": true,
+    "originalUnchanged": true,
+    "verifiedFiles": 30,
+    "sessionsClosed": 2
+  },
+  "02-rename": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:05:17.783Z",
+    "finished": "2026-12-28T05:06:57.684Z",
+    "status": "VERIFIED",
+    "reason": null,
+    "release": "HOLD",
+    "attempted": true,
+    "originalUnchanged": true,
+    "verifiedFiles": 30,
+    "sessionsClosed": 2
+  },
+  "03-duplicate": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:15:52.906Z",
+    "finished": "2026-12-28T05:16:35.154Z",
+    "status": "BLOCKED",
+    "reason": "DESIGNATOR_TAKEN R3",
+    "release": "HOLD",
+    "attempted": false,
+    "originalUnchanged": true,
+    "verifiedFiles": 18,
+    "sessionsClosed": 1
+  },
+  "04-conflict": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:16:35.276Z",
+    "finished": "2026-12-28T05:17:17.000Z",
+    "status": "BLOCKED",
+    "reason": "FOOTPRINT_CONFLICT",
+    "release": "HOLD",
+    "attempted": false,
+    "originalUnchanged": true,
+    "verifiedFiles": 18,
+    "sessionsClosed": 1
+  },
+  "05-model-preview": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:08:46.070Z",
+    "finished": "2026-12-28T05:10:35.875Z",
+    "status": "PREVIEW",
+    "reason": null,
+    "release": "HOLD",
+    "attempted": false,
+    "originalUnchanged": true,
+    "verifiedFiles": 18,
+    "sessionsClosed": 1
+  },
+  "06-model-apply": {
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "started": "2026-12-28T05:10:36.361Z",
+    "finished": "2026-12-28T05:12:15.791Z",
+    "status": "VERIFIED",
+    "reason": null,
+    "release": "HOLD",
+    "attempted": true,
+    "originalUnchanged": true,
+    "verifiedFiles": 30,
+    "sessionsClosed": 2
+  }
+}
