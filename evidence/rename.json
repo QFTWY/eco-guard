@@ -1,0 +1,479 @@
+{
+  "mode": "demo",
+  "project": "prompt-badge-4layer.eprj3",
+  "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+  "started": "2026-12-28T05:05:17.783Z",
+  "status": "VERIFIED",
+  "release": "HOLD",
+  "attempted": true,
+  "intent": {
+    "kind": "rename",
+    "ref": "R7",
+    "to": "R107",
+    "donor": "",
+    "reason": "将 R7 编入第 100 组，保留坐标和连线"
+  },
+  "version": {
+    "header": "JLCEDA Pro 4.1.128.eafc08c8",
+    "connected": true,
+    "bridgeVersion": "4.1.128.eafc08c8"
+  },
+  "before": {
+    "sch": 294,
+    "pcb": 295,
+    "pages": [
+      "P1"
+    ],
+    "missingPCB": [],
+    "extraPCB": [
+      "U6"
+    ],
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    }
+  },
+  "baselineHash": "99a3a790f7d8c4c4ae956d18dee5cc9ca3ed540b38531ae53a1f82e0ae9c41fc",
+  "refusals": [
+    {
+      "name": "duplicate",
+      "reason": "DESIGNATOR_TAKEN R3",
+      "intent": {
+        "kind": "rename",
+        "ref": "R7",
+        "to": "R3",
+        "donor": "",
+        "reason": "负例，位号冲突"
+      },
+      "written": false
+    },
+    {
+      "name": "conflict",
+      "reason": "FOOTPRINT_CONFLICT",
+      "intent": {
+        "kind": "material",
+        "ref": "R7",
+        "to": "C45783",
+        "donor": "C1",
+        "reason": "负例，原封装不兼容"
+      },
+      "written": false
+    }
+  ],
+  "plan": {
+    "intent": {
+      "kind": "rename",
+      "ref": "R7",
+      "to": "R107",
+      "donor": "",
+      "reason": "将 R7 编入第 100 组，保留坐标和连线"
+    },
+    "changes": [
+      [
+        "Designator",
+        "R7",
+        "R107"
+      ]
+    ],
+    "effects": [
+      {
+        "pin": "1",
+        "net": "3V3",
+        "peers": [
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C16",
+          "C17",
+          "C6",
+          "J2",
+          "SW2",
+          "U1",
+          "U4",
+          "U5"
+        ]
+      },
+      {
+        "pin": "2",
+        "net": "NRST",
+        "peers": [
+          "C9",
+          "SW1",
+          "U1"
+        ]
+      }
+    ],
+    "uid": "gge18",
+    "footprint": "R0402",
+    "page": "P1",
+    "invariants": [
+      "只处理单一位号",
+      "保留引脚网络、位号之外的身份标识、封装与位置",
+      "保留所有非目标器件",
+      "禁止新增规则问题",
+      "禁止覆盖源工程"
+    ],
+    "risks": [
+      "SCH 基线严格检查未通过，禁止制造放行。",
+      "PCB 基线严格检查未通过，禁止制造放行。"
+    ],
+    "expected": {
+      "sch": {
+        "page": "4eb6b3069cd84399",
+        "id": "32b149b6d21539a7",
+        "uid": "gge18",
+        "sku": "C25744",
+        "fp": "a2cd2b31b9d65ecb"
+      },
+      "pcb": {
+        "page": "66ca923537ac7ac5",
+        "id": "b12caa5360071c1d",
+        "uid": "gge18",
+        "sku": "C25744",
+        "fp": "a2cd2b31b9d65ecb"
+      }
+    }
+  },
+  "approval": "41411f0529ac76d3f14ef9d4f7cbfe8e3bf836db75e11e6090aadf68ebffd3bf",
+  "authority": "固定哈希公开样板回归",
+  "changedFiles": [
+    "pcb/PCB1.epcb2",
+    "prompt-badge-4layer.eprj3",
+    "sch/Schematic1/P1.esch2"
+  ],
+  "after": {
+    "sch": 294,
+    "pcb": 295,
+    "pages": [
+      "P1"
+    ],
+    "missingPCB": [],
+    "extraPCB": [
+      "U6"
+    ],
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    }
+  },
+  "comparison": {
+    "matched": true,
+    "unexpected": [],
+    "diffs": [
+      {
+        "path": "/sch/60/ref",
+        "from": "R7",
+        "to": "R107"
+      },
+      {
+        "path": "/pcb/209/ref",
+        "from": "R7",
+        "to": "R107"
+      },
+      {
+        "path": "/netlists/sch/components/gge18/props/Designator",
+        "from": "R7",
+        "to": "R107"
+      },
+      {
+        "path": "/netlists/pcb/components/gge18/props/Designator",
+        "from": "R7",
+        "to": "R107"
+      },
+      {
+        "path": "/sources/0/designator",
+        "from": "R7",
+        "to": "R107"
+      },
+      {
+        "path": "/sources/0/properties/Designator",
+        "from": "R7",
+        "to": "R107"
+      }
+    ],
+    "excluded": [
+      {
+        "path": "/sch/217/props/@Update Date",
+        "from": "2026-11-24",
+        "to": "2026-12-28"
+      },
+      {
+        "path": "/sch/217/props/@Create Date",
+        "from": "2026-11-24",
+        "to": "2026-12-28"
+      },
+      {
+        "path": "/sch/217/props/@Create Time",
+        "from": "13:13:08",
+        "to": "13:06:09"
+      },
+      {
+        "path": "/sch/217/props/@Update Time",
+        "from": "13:13:08",
+        "to": "13:06:09"
+      }
+    ],
+    "checksUnchanged": true,
+    "target": {
+      "sch": {
+        "ref": "R107",
+        "sku": "C25744",
+        "part": "0402WGF1002TCE",
+        "value": "10kΩ",
+        "netSku": "C25744"
+      },
+      "pcb": {
+        "ref": "R107",
+        "sku": "C25744",
+        "part": "0402WGF1002TCE",
+        "value": "10kΩ",
+        "netSku": "C25744"
+      }
+    }
+  },
+  "exports": {
+    "errors": [],
+    "bomRows": 295,
+    "placementRows": 295,
+    "layers": 12,
+    "changedFiles": [
+      "Drill_NPTH_Through.DRL",
+      "Drill_PTH_Through_Via.DRL",
+      "Drill_PTH_Through.DRL",
+      "FlyingProbeTesting.json",
+      "Gerber_BoardOutlineLayer.GKO",
+      "Gerber_BottomLayer.GBL",
+      "Gerber_BottomSilkscreenLayer.GBO",
+      "Gerber_BottomSolderMaskLayer.GBS",
+      "Gerber_DocumentLayer.GDL",
+      "Gerber_DrillDrawingLayer.GDD",
+      "Gerber_InnerLayer1.G1",
+      "Gerber_InnerLayer2.G2",
+      "Gerber_TopLayer.GTL",
+      "Gerber_TopPasteMaskLayer.GTP",
+      "Gerber_TopSilkscreenLayer.GTO",
+      "Gerber_TopSolderMaskLayer.GTS"
+    ]
+  },
+  "recheck": {
+    "sch": {
+      "ref": "R107",
+      "sku": "C25744",
+      "part": "0402WGF1002TCE",
+      "value": "10kΩ",
+      "netSku": "C25744"
+    },
+    "pcb": {
+      "ref": "R107",
+      "sku": "C25744",
+      "part": "0402WGF1002TCE",
+      "value": "10kΩ",
+      "netSku": "C25744"
+    },
+    "bom": {
+      "Comment": "10kΩ",
+      "Footprint": "R0402",
+      "Value": "10kΩ",
+      "Manufacturer Part": "0402WGF1002TCE",
+      "Manufacturer": "UNI-ROYAL(厚声)",
+      "Supplier Part": "C25744",
+      "Supplier": "LCSC"
+    },
+    "placement": {
+      "Device": "0402WGF1002TCE",
+      "Footprint": "R0402",
+      "Mid X": "40.386mm",
+      "Mid Y": "-38.1mm",
+      "Ref X": "40.386mm",
+      "Ref Y": "-38.1mm",
+      "Pad X": "40.819mm",
+      "Pad Y": "-38.1mm",
+      "Pins": "2",
+      "Layer": "T",
+      "Rotation": "180",
+      "SMD": "Yes",
+      "Comment": "10kΩ",
+      "Value": "10kΩ",
+      "Type": "厚膜电阻",
+      "Supplier": "LCSC",
+      "Datasheet": "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html"
+    }
+  },
+  "libraryWarning": false,
+  "originalUnchanged": true,
+  "finished": "2026-12-28T05:06:57.684Z",
+  "events": [
+    {
+      "time": "2026-12-28T05:05:19.523Z",
+      "step": "doctor",
+      "header": "JLCEDA Pro 4.1.128.eafc08c8",
+      "connected": true,
+      "bridgeVersion": "4.1.128.eafc08c8"
+    },
+    {
+      "time": "2026-12-28T05:05:29.615Z",
+      "step": "session.open",
+      "file": "prompt-badge-4layer.eprj3",
+      "headless": true
+    },
+    {
+      "time": "2026-12-28T05:05:31.391Z",
+      "step": "loading",
+      "retry": 1
+    },
+    {
+      "time": "2026-12-28T05:06:00.781Z",
+      "step": "invoke",
+      "action": "scan"
+    },
+    {
+      "time": "2026-12-28T05:06:00.855Z",
+      "step": "baseline",
+      "sch": 294,
+      "pcb": 295,
+      "pages": [
+        "P1"
+      ],
+      "missingPCB": [],
+      "extraPCB": [
+        "U6"
+      ],
+      "checks": {
+        "sch": {
+          "passed": false,
+          "groups": 2
+        },
+        "pcb": {
+          "passed": false,
+          "groups": 1
+        }
+      }
+    },
+    {
+      "time": "2026-12-28T05:06:00.858Z",
+      "step": "blocked",
+      "name": "duplicate",
+      "reason": "DESIGNATOR_TAKEN R3"
+    },
+    {
+      "time": "2026-12-28T05:06:00.860Z",
+      "step": "blocked",
+      "name": "conflict",
+      "reason": "FOOTPRINT_CONFLICT"
+    },
+    {
+      "time": "2026-12-28T05:06:00.861Z",
+      "step": "dry-run",
+      "changes": [
+        [
+          "Designator",
+          "R7",
+          "R107"
+        ]
+      ],
+      "approval": "41411f0529ac76d3f14ef9d4f7cbfe8e3bf836db75e11e6090aadf68ebffd3bf"
+    },
+    {
+      "time": "2026-12-28T05:06:05.249Z",
+      "step": "invoke",
+      "action": "export"
+    },
+    {
+      "time": "2026-12-28T05:06:05.268Z",
+      "step": "authorized",
+      "scope": "固定哈希公开样板回归",
+      "ref": "R7"
+    },
+    {
+      "time": "2026-12-28T05:06:14.124Z",
+      "step": "invoke",
+      "action": "apply"
+    },
+    {
+      "time": "2026-12-28T05:06:16.875Z",
+      "step": "session.closed"
+    },
+    {
+      "time": "2026-12-28T05:06:19.372Z",
+      "step": "session.open",
+      "file": "prompt-badge-4layer.eprj3",
+      "headless": true
+    },
+    {
+      "time": "2026-12-28T05:06:21.524Z",
+      "step": "loading",
+      "retry": 1
+    },
+    {
+      "time": "2026-12-28T05:06:50.856Z",
+      "step": "invoke",
+      "action": "scan"
+    },
+    {
+      "time": "2026-12-28T05:06:56.015Z",
+      "step": "invoke",
+      "action": "export"
+    },
+    {
+      "time": "2026-12-28T05:06:56.034Z",
+      "step": "reopened",
+      "target": {
+        "sch": {
+          "ref": "R107",
+          "sku": "C25744",
+          "part": "0402WGF1002TCE",
+          "value": "10kΩ",
+          "netSku": "C25744"
+        },
+        "pcb": {
+          "ref": "R107",
+          "sku": "C25744",
+          "part": "0402WGF1002TCE",
+          "value": "10kΩ",
+          "netSku": "C25744"
+        }
+      },
+      "unexpected": 0,
+      "errors": []
+    },
+    {
+      "time": "2026-12-28T05:06:57.663Z",
+      "step": "session.closed"
+    },
+    {
+      "time": "2026-12-28T05:06:57.684Z",
+      "step": "result",
+      "status": "VERIFIED",
+      "release": "HOLD",
+      "originalUnchanged": true
+    }
+  ],
+  "artifactDigests": {
+    "BOM.csv": {
+      "bytes": 6590,
+      "sha256": "240386418dd89094a0468733be6075bf34ade584210b6749e48cde42bc6c6749"
+    },
+    "PickAndPlace.csv": {
+      "bytes": 127992,
+      "sha256": "8ce0964f7715e04f552aa35e9e0ec0a82a1a8773a41062bd00caad8e0972a3f9"
+    },
+    "Gerber.zip": {
+      "bytes": 513151,
+      "sha256": "6fc19aebd7827e6c977d61b5dd3e250932a8a06fddf6a020f0d3298ebced6ea7"
+    }
+  }
+}

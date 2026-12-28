@@ -1,0 +1,15 @@
+{
+  "provider": "openai",
+  "model": "gpt-6.3-astra",
+  "raw": "{\"kind\":\"reject\",\"ref\":\"R7\",\"to\":\"\",\"donor\":\"\",\"reason\":\"未提供 R7 与 R3 的引脚数、阻值及封装规格，无法确认两者为同规格两脚电阻，直接同步 C25900 存在物料错配风险。\"}",
+  "tokens": "13,617",
+  "params": {
+    "host": "codex exec",
+    "sandbox": "read-only",
+    "outputSchema": true
+  },
+  "request": "仅将 R7 的物料属性按同板 R3 改成 C25900，保留封装、网络、库绑定和坐标。",
+  "ms": 119463,
+  "cost": null,
+  "time": "2026-12-28T05:01:32.326Z"
+}

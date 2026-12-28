@@ -1,0 +1,88 @@
+{
+  "mode": "inventory",
+  "project": "RA6E2.eprj3",
+  "sourceHash": "6b42e7fbe30b9acd90560e463b1ed36896d7d3653024835740f3d74cb77d05e7",
+  "started": "2026-12-28T05:04:05.760Z",
+  "status": "INVENTORY",
+  "release": "HOLD",
+  "attempted": false,
+  "version": {
+    "header": "JLCEDA Pro 4.1.128.eafc08c8",
+    "connected": true,
+    "bridgeVersion": "4.1.128.eafc08c8"
+  },
+  "docs": [
+    {
+      "name": "P1",
+      "side": "sch",
+      "count": 38,
+      "parent": "Schematic1"
+    },
+    {
+      "name": "P1",
+      "side": "sch",
+      "count": 0,
+      "parent": "Schematic2"
+    },
+    {
+      "name": "PCB1",
+      "side": "pcb",
+      "count": 35
+    },
+    {
+      "name": "PCB1_1",
+      "side": "pcb",
+      "count": 35
+    },
+    {
+      "name": "PCB2",
+      "side": "pcb",
+      "count": 35,
+      "parent": "地奇星RA6E2"
+    },
+    {
+      "name": "PCB3",
+      "side": "pcb",
+      "count": 35,
+      "parent": "Board1"
+    }
+  ],
+  "originalUnchanged": true,
+  "finished": "2026-12-28T05:05:02.163Z",
+  "events": [
+    {
+      "time": "2026-12-28T05:04:08.033Z",
+      "step": "doctor",
+      "header": "JLCEDA Pro 4.1.128.eafc08c8",
+      "connected": true,
+      "bridgeVersion": "4.1.128.eafc08c8"
+    },
+    {
+      "time": "2026-12-28T05:04:15.621Z",
+      "step": "session.open",
+      "file": "RA6E2.eprj3",
+      "headless": true
+    },
+    {
+      "time": "2026-12-28T05:04:17.554Z",
+      "step": "loading",
+      "retry": 1
+    },
+    {
+      "time": "2026-12-28T05:04:59.935Z",
+      "step": "invoke",
+      "action": "inventory"
+    },
+    {
+      "time": "2026-12-28T05:05:02.141Z",
+      "step": "session.closed"
+    },
+    {
+      "time": "2026-12-28T05:05:02.163Z",
+      "step": "result",
+      "status": "INVENTORY",
+      "release": "HOLD",
+      "originalUnchanged": true
+    }
+  ]
+}

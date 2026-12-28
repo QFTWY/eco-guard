@@ -1,0 +1,249 @@
+{
+  "mode": "preview",
+  "project": "prompt-badge-4layer.eprj3",
+  "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+  "started": "2026-12-28T05:08:46.070Z",
+  "status": "PREVIEW",
+  "release": "HOLD",
+  "attempted": false,
+  "intent": {
+    "kind": "material",
+    "ref": "R7",
+    "to": "C25900",
+    "donor": "R3",
+    "reason": "同板两脚厚膜电阻，封装、额定功率、耐压、精度及厂商一致，符合物料实例字段同步条件。仅生成预览，保留封装、网络、库绑定和坐标。阻值由10kΩ降至4.7kΩ，需复核复位上拉电流及复位时序。"
+  },
+  "version": {
+    "header": "JLCEDA Pro 4.1.128.eafc08c8",
+    "connected": true,
+    "bridgeVersion": "4.1.128.eafc08c8"
+  },
+  "before": {
+    "sch": 294,
+    "pcb": 295,
+    "pages": [
+      "P1"
+    ],
+    "missingPCB": [],
+    "extraPCB": [
+      "U6"
+    ],
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    }
+  },
+  "baselineHash": "a50c48ea01005e29097bebfbb5b1ba06d59d5e790f20af4eab7c7eba3adea989",
+  "plan": {
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "同板两脚厚膜电阻，封装、额定功率、耐压、精度及厂商一致，符合物料实例字段同步条件。仅生成预览，保留封装、网络、库绑定和坐标。阻值由10kΩ降至4.7kΩ，需复核复位上拉电流及复位时序。"
+    },
+    "changes": [
+      [
+        "Supplier Part",
+        "C25744",
+        "C25900"
+      ],
+      [
+        "Manufacturer Part",
+        "0402WGF1002TCE",
+        "0402WGF4701TCE"
+      ],
+      [
+        "Value",
+        "10kΩ",
+        "4.7kΩ"
+      ],
+      [
+        "LCSC Part Name",
+        "厚膜电阻 10kΩ ±1%",
+        "厚膜电阻 4.7kΩ ±1%"
+      ],
+      [
+        "Description",
+        "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+        "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;"
+      ],
+      [
+        "Datasheet",
+        "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html",
+        "https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html"
+      ]
+    ],
+    "effects": [
+      {
+        "pin": "1",
+        "net": "3V3",
+        "peers": [
+          "C10",
+          "C11",
+          "C12",
+          "C13",
+          "C14",
+          "C16",
+          "C17",
+          "C6",
+          "J2",
+          "SW2",
+          "U1",
+          "U4",
+          "U5"
+        ]
+      },
+      {
+        "pin": "2",
+        "net": "NRST",
+        "peers": [
+          "C9",
+          "SW1",
+          "U1"
+        ]
+      }
+    ],
+    "uid": "gge18",
+    "footprint": "R0402",
+    "page": "P1",
+    "invariants": [
+      "只处理单一位号",
+      "保留引脚网络、位号之外的身份标识、封装与位置",
+      "保留所有非目标器件",
+      "禁止新增规则问题",
+      "禁止覆盖源工程"
+    ],
+    "risks": [
+      "仅更新实例物料字段，器件库绑定不变。须复核库同步、阻值变化、电路功能与采购可用性。",
+      "SCH 基线严格检查未通过，禁止制造放行。",
+      "PCB 基线严格检查未通过，禁止制造放行。"
+    ],
+    "expected": {
+      "sch": {
+        "page": "4eb6b3069cd84399",
+        "id": "32b149b6d21539a7",
+        "uid": "gge18",
+        "sku": "C25744",
+        "fp": "a2cd2b31b9d65ecb"
+      },
+      "pcb": {
+        "page": "66ca923537ac7ac5",
+        "id": "b12caa5360071c1d",
+        "uid": "gge18",
+        "sku": "C25744",
+        "fp": "a2cd2b31b9d65ecb"
+      }
+    }
+  },
+  "approval": "d4734f1fbaaf068e21881c89d8de9c74ca296028ce6413b08d6b48eb79d20901",
+  "originalUnchanged": true,
+  "finished": "2026-12-28T05:10:35.875Z",
+  "events": [
+    {
+      "time": "2026-12-28T05:08:47.906Z",
+      "step": "doctor",
+      "header": "JLCEDA Pro 4.1.128.eafc08c8",
+      "connected": true,
+      "bridgeVersion": "4.1.128.eafc08c8"
+    },
+    {
+      "time": "2026-12-28T05:08:55.736Z",
+      "step": "session.open",
+      "file": "prompt-badge-4layer.eprj3",
+      "headless": true
+    },
+    {
+      "time": "2026-12-28T05:08:58.948Z",
+      "step": "loading",
+      "retry": 1
+    },
+    {
+      "time": "2026-12-28T05:10:06.415Z",
+      "step": "loading",
+      "retry": 2
+    },
+    {
+      "time": "2026-12-28T05:10:32.713Z",
+      "step": "invoke",
+      "action": "scan"
+    },
+    {
+      "time": "2026-12-28T05:10:33.044Z",
+      "step": "baseline",
+      "sch": 294,
+      "pcb": 295,
+      "pages": [
+        "P1"
+      ],
+      "missingPCB": [],
+      "extraPCB": [
+        "U6"
+      ],
+      "checks": {
+        "sch": {
+          "passed": false,
+          "groups": 2
+        },
+        "pcb": {
+          "passed": false,
+          "groups": 1
+        }
+      }
+    },
+    {
+      "time": "2026-12-28T05:10:33.058Z",
+      "step": "dry-run",
+      "changes": [
+        [
+          "Supplier Part",
+          "C25744",
+          "C25900"
+        ],
+        [
+          "Manufacturer Part",
+          "0402WGF1002TCE",
+          "0402WGF4701TCE"
+        ],
+        [
+          "Value",
+          "10kΩ",
+          "4.7kΩ"
+        ],
+        [
+          "LCSC Part Name",
+          "厚膜电阻 10kΩ ±1%",
+          "厚膜电阻 4.7kΩ ±1%"
+        ],
+        [
+          "Description",
+          "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;",
+          "电阻类型:厚膜电阻;阻值:4.7kΩ;精度:±1%;功率:62.5mW;工作电压:50V;温度系数:±100ppm/℃;"
+        ],
+        [
+          "Datasheet",
+          "https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html",
+          "https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html"
+        ]
+      ],
+      "approval": "d4734f1fbaaf068e21881c89d8de9c74ca296028ce6413b08d6b48eb79d20901"
+    },
+    {
+      "time": "2026-12-28T05:10:35.811Z",
+      "step": "session.closed"
+    },
+    {
+      "time": "2026-12-28T05:10:35.875Z",
+      "step": "result",
+      "status": "PREVIEW",
+      "release": "HOLD",
+      "originalUnchanged": true
+    }
+  ]
+}

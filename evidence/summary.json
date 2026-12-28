@@ -1,0 +1,55 @@
+{
+  "material": {
+    "project": "prompt-badge-4layer.eprj3",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "count": 30,
+    "originalUnchanged": true
+  },
+  "rename": {
+    "project": "prompt-badge-4layer.eprj3",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "count": 30,
+    "originalUnchanged": true
+  },
+  "model-preview": {
+    "project": "prompt-badge-4layer.eprj3",
+    "status": "PREVIEW",
+    "release": "HOLD",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "count": 18,
+    "originalUnchanged": true
+  },
+  "model-apply": {
+    "project": "prompt-badge-4layer.eprj3",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "count": 30,
+    "originalUnchanged": true
+  },
+  "inventory": {
+    "project": "RA6E2.eprj3",
+    "status": "INVENTORY",
+    "release": "HOLD",
+    "sourceHash": "6b42e7fbe30b9acd90560e463b1ed36896d7d3653024835740f3d74cb77d05e7",
+    "count": 32,
+    "originalUnchanged": true
+  },
+  "missing": {
+    "project": "NE555 Breathing Light.eprj3",
+    "status": "BLOCKED",
+    "release": "HOLD",
+    "sourceHash": "4c42ade8df6c7c69af717b78ceef8fe3fd8e0710b04d080b559e019fb516ce1f",
+    "count": 20,
+    "originalUnchanged": true,
+    "reason": "MISSING_PCB R1"
+  },
+  "restore": {
+    "source": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "restored": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5"
+  }
+}
