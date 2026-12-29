@@ -6,11 +6,13 @@
 
 **为什么需要重开？** 在嘉立创 EDA 4.1.128 的实测中，一次性修改制造商型号和供应商料号后，R7 的制造商型号已变，供应商料号却为空。分两步写、立即回读、重开并核查导出 BOM 后，R7 的新料号为 `C25900`。[写入对照](evidence/sku-regression.json) · [完整改版记录](evidence/material.json) · [目标验收表](docs/acceptance.md)
 
+[下载 98 秒演示视频](https://raw.githubusercontent.com/QFTWY/eco-guard/main/docs/demo.mp4) · [分段简介](docs/video.md) · [自动测试](https://github.com/QFTWY/eco-guard/actions)
+
 ## 0.2.0 实测重点
 
 - 自建 [Sense8 Rev B](docs/sense8.md)。U1 从 ATtiny45V 升级至 ATtiny85，J2 在两款四针 PH 连接器之间换型。两组分别重新绑定库器件、同步 PCB、重开、导出和恢复。[换型记录](evidence/sense8.json)
 - 两组各核对 119 段走线、2 个过孔、14 个位号、46 根原理图短线。仅 U1 允许 8 根指定短线的引脚端改变。额外渲染 [MCU](evidence/mcu-layers.json) 和 [连接器](evidence/connector-layers.json) 导出的 8 个生产图层和 2 个钻孔文件。
-- [模型横评](docs/workbuddy.md) 覆盖 9 家。提取 JSON 后，8 家通过全部五条分类测试。Step-5 误拒绝了允许的改名。执行 `node eco.mjs matrix` 可离线复核。
+- [模型横评](docs/workbuddy.md) 覆盖 10 家。按动作字段计分，9 家首次五题全对，Step-5 原题复测后通过。十份换料提案在十个独立工程副本中完成写回和复验。执行 `node eco.mjs audit` 离线核对回答、运行摘要和失败记录。
 
 ![从 Sense8 制造文件生成的板图](evidence/sense8.png)
 
@@ -55,7 +57,16 @@ node eco.mjs demo --fixture connector
 
 将整个项目文件夹作为 `eco-guard` 技能目录，保留 [SKILL.md](SKILL.md)、agents、lib、schema、examples 和根目录执行器。Codex 可把文件夹放入个人 skills 目录后重新加载，或在本项目中明确指向 SKILL.md。示例提示词见 [固定用例](examples/cases.json)。宿主只输出 JSON 提案，不接触写回函数。
 
-此次固定批次共有 **9 家厂商、45 条分类，44 条符合期望**。两家回答需要提取 Markdown 代码块。严格格式与五题全对同时满足的有 6 家。WorkBuddy 使用宿主菜单指定模型，回答按字段转录，部分参数与 token 未知。[记录](evidence/workbuddy.json) · [真实工程回放说明](docs/workbuddy.md)。不把宿主测试等同于官方 API 直连。
+**10 家厂商首次合计 49/50，含一次独立重试为 54/55。** 第一次的 Step-5 误拒绝了未占用位号改名，整批拦截。两家需提取 Markdown 代码块，Gemini 网页仅展示 JSON 树，第二题理由误述封装。评分检查结构与动作字段，理由另外复核。
+
+WorkBuddy 8 家、Codex 1 家、Gemini 网页 1 家。仅第一题换料提案进入真实 EDA，另四题按分类统计。[查看逐家成绩和复跑命令](docs/workbuddy.md)。网站及桌面宿主不提供全部采样参数、原始 API 报文和账单。豆包、Claude 未测，小米与阶跃星辰为补充厂商。
+
+```powershell
+node eco.mjs matrix --supplement
+node eco.mjs audit
+```
+
+以上命令离线检查历史证据。要让其他模型参与测试，用 `node eco.mjs prompt` 获取五题，将新回答保存为 UTF-8 文本，运行 `node eco.mjs import --provider NAME --response ANSWER.txt`。整批合格才输出第一题的预览输入，后续按下方流程人工确认。
 
 OpenAI 通过已登录的 Codex CLI 0.177.4 调用 `gpt-6.3-astra`。模型名称来自本机宿主日志。5 条逐条测试和 5 条同组批处理均通过，仅计一次。模型回复、参数、耗时、宿主报告的 token 在 [逐条记录](evidence/model-single.json) 和 [批量记录](evidence/model-batch.json)。订阅宿主没有给出逐次账单，cost 为 null。最初规格不完整时模型拒绝换料，保留[首轮记录](evidence/initial-refusal.json)。模型输出曾实际进入[预览](evidence/model-preview.json)和[写后复验](evidence/model-apply.json)。
 
