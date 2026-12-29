@@ -1,0 +1,314 @@
+{
+  "project": "Sense8 Rev B",
+  "sourceHash": "cd34cfb8ee71b969beebed39df613eaf794b026d3f25edf33c8beebcf8deacac",
+  "routing": {
+    "success": true,
+    "totalNetsCount": 11,
+    "successNetsCount": 11,
+    "failedNets": [],
+    "duration": 33114
+  },
+  "negative": {
+    "wrongSymbol": {
+      "code": "REPLACE_REJECTED",
+      "message": "符号外框宽度偏差超过 5%（当前 500，目标 220）（目标器件 libraryUuid=0819f05c4eef4c71ace90d822a990e87 name=ATTINY85-20SU，当前器件 primitiveId=954a579a2c0f0af6）"
+    },
+    "beforeWiringRepair": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "overlapBeforeCorrection": [
+      {
+        "x": 21.148,
+        "y": 16.63281,
+        "width": 0.6300000000000026,
+        "height": 0.21428500000000028
+      }
+    ],
+    "failedFontCheck": {
+      "status": "FAILED",
+      "unexpected": [
+        {
+          "path": "/geometry/labels/12/FontSize",
+          "from": 40,
+          "to": 45
+        }
+      ],
+      "changedTopSilkPixels": 2006
+    }
+  },
+  "tests": [
+    {
+      "name": "mcu",
+      "intent": {
+        "kind": "swap",
+        "ref": "U1",
+        "to": "C31540447",
+        "donor": "",
+        "reason": "3.3V、1MHz 条件下从 ATtiny45V 换成 ATtiny85，保留引脚网络与 PCB 位置。"
+      },
+      "status": "VERIFIED",
+      "started": "2026-12-29T05:30:28.947Z",
+      "finished": "2026-12-29T05:31:38.683Z",
+      "sourceHash": "cd34cfb8ee71b969beebed39df613eaf794b026d3f25edf33c8beebcf8deacac",
+      "before": {
+        "sch": 14,
+        "pcb": 14,
+        "pages": [
+          "P1"
+        ],
+        "missingPCB": [],
+        "extraPCB": [],
+        "checks": {
+          "sch": {
+            "passed": true,
+            "groups": 0
+          },
+          "pcb": {
+            "passed": true,
+            "groups": 0
+          }
+        }
+      },
+      "after": {
+        "sch": 14,
+        "pcb": 14,
+        "pages": [
+          "P1"
+        ],
+        "missingPCB": [],
+        "extraPCB": [],
+        "checks": {
+          "sch": {
+            "passed": true,
+            "groups": 0
+          },
+          "pcb": {
+            "passed": true,
+            "groups": 0
+          }
+        }
+      },
+      "recheck": {
+        "sch": {
+          "ref": "U1",
+          "part": "ATTINY85-20SU",
+          "sku": "C31540447",
+          "netSku": "C31540447",
+          "device": "fceb200f77fb25f7"
+        },
+        "pcb": {
+          "ref": "U1",
+          "part": "ATTINY85-20SU",
+          "sku": "C31540447",
+          "netSku": "C31540447",
+          "device": "fceb200f77fb25f7"
+        },
+        "bom": {
+          "Comment": "ATTINY85-20SU",
+          "Footprint": "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL",
+          "Value": "",
+          "Manufacturer Part": "ATTINY85-20SU",
+          "Manufacturer": "MICROCHIP(美国微芯)",
+          "Supplier Part": "C31540447",
+          "Supplier": "LCSC"
+        },
+        "placement": {
+          "Device": "ATTINY85-20SU_C31540447",
+          "Footprint": "SOIC-8_L5.3-W5.3-P1.27-LS8.0-BL",
+          "Mid X": "23.368mm",
+          "Mid Y": "12.192mm",
+          "Ref X": "23.368mm",
+          "Ref Y": "12.192mm",
+          "Pad X": "21.463mm",
+          "Pad Y": "8.662mm",
+          "Pins": "8",
+          "Layer": "T",
+          "Rotation": "0",
+          "SMD": "Yes",
+          "Comment": "ATTINY85-20SU",
+          "Value": "",
+          "Type": "",
+          "Supplier": "LCSC",
+          "Datasheet": "https://item.szlcsc.com/datasheet/ATTINY85-20SU/33275182.html"
+        }
+      },
+      "originalUnchanged": true,
+      "approval": "af37f734ed1ae8ba03e149a2085773a1e145af52f49961dd8fcfd29eaf7d9f95",
+      "changedFiles": [
+        "pcb/PCB1.epcb2",
+        "sch/Schematic1/P1.esch2",
+        "Sense8 Rev B.eprj3"
+      ],
+      "restored": "cd34cfb8ee71b969beebed39df613eaf794b026d3f25edf33c8beebcf8deacac",
+      "counts": {
+        "tracks": 119,
+        "vias": 2,
+        "labels": 14,
+        "wires": 46
+      },
+      "geometryBefore": "160e4bb47f69fd99c473fd01cc333b864f5e6a3ec34c696c3df1bb9642a9e760",
+      "geometryAfter": "f6d5e12ef1ac3475e2fbc1655a6ff328d4ed7bdaa84d24c38632e1cedaeb373e",
+      "compared": 117,
+      "unexpected": [],
+      "version": "JLCEDA Pro 4.1.128.eafc08c8",
+      "release": "MANUAL_REVIEW",
+      "deviceBefore": "1ac422c92f03675f",
+      "deviceAfter": "fceb200f77fb25f7",
+      "files": {
+        "BOM.csv": {
+          "bytes": 1786,
+          "sha256": "1fbaf6aa531c72790e004c561f4b5b99c913363a272393750a7843803faff27a"
+        },
+        "PickAndPlace.csv": {
+          "bytes": 6240,
+          "sha256": "38d2ddf423f6b6fbd683347da098985e5308241ceb0cbf9bedadf0c2b205c4ca"
+        },
+        "Gerber.zip": {
+          "bytes": 36278,
+          "sha256": "aba1f30200a61b18987eef2ee838fbd0bca2e6d51ef82d87b9c9503c7cd80774"
+        }
+      },
+      "gerberLayers": 10
+    },
+    {
+      "name": "connector",
+      "intent": {
+        "kind": "swap",
+        "ref": "J2",
+        "to": "C7473083",
+        "donor": "",
+        "reason": "传感器口更换为同系列四针连接器，保留 2mm 间距与线序。"
+      },
+      "status": "VERIFIED",
+      "started": "2026-12-29T05:32:06.540Z",
+      "finished": "2026-12-29T05:33:15.223Z",
+      "sourceHash": "cd34cfb8ee71b969beebed39df613eaf794b026d3f25edf33c8beebcf8deacac",
+      "before": {
+        "sch": 14,
+        "pcb": 14,
+        "pages": [
+          "P1"
+        ],
+        "missingPCB": [],
+        "extraPCB": [],
+        "checks": {
+          "sch": {
+            "passed": true,
+            "groups": 0
+          },
+          "pcb": {
+            "passed": true,
+            "groups": 0
+          }
+        }
+      },
+      "after": {
+        "sch": 14,
+        "pcb": 14,
+        "pages": [
+          "P1"
+        ],
+        "missingPCB": [],
+        "extraPCB": [],
+        "checks": {
+          "sch": {
+            "passed": true,
+            "groups": 0
+          },
+          "pcb": {
+            "passed": true,
+            "groups": 0
+          }
+        }
+      },
+      "recheck": {
+        "sch": {
+          "ref": "J2",
+          "part": "HC-PH-4A-L-K-10",
+          "sku": "C7473083",
+          "netSku": "C7473083",
+          "device": "5679d1f8bcf2767e"
+        },
+        "pcb": {
+          "ref": "J2",
+          "part": "HC-PH-4A-L-K-10",
+          "sku": "C7473083",
+          "netSku": "C7473083",
+          "device": "5679d1f8bcf2767e"
+        },
+        "bom": {
+          "Comment": "HC-PH-4A-L-K-10",
+          "Footprint": "CONN-TH_4P-P2.00_HCTL_HC-PH-4A-X",
+          "Value": "",
+          "Manufacturer Part": "HC-PH-4A-L-K-10",
+          "Manufacturer": "HCTL(华灿天禄)",
+          "Supplier Part": "C7473083",
+          "Supplier": "LCSC"
+        },
+        "placement": {
+          "Device": "HC-PH-4A-L-K-10",
+          "Footprint": "CONN-TH_4P-P2.00_HCTL_HC-PH-4A-X",
+          "Mid X": "30.861mm",
+          "Mid Y": "21.438mm",
+          "Ref X": "30.861mm",
+          "Ref Y": "21.438mm",
+          "Pad X": "27.861mm",
+          "Pad Y": "21.438mm",
+          "Pins": "4",
+          "Layer": "T",
+          "Rotation": "0",
+          "SMD": "No",
+          "Comment": "HC-PH-4A-L-K-10",
+          "Value": "",
+          "Type": "",
+          "Supplier": "LCSC",
+          "Datasheet": "https://item.szlcsc.com/datasheet/HC-PH-4A-L-K-10/8533443.html"
+        }
+      },
+      "originalUnchanged": true,
+      "approval": "0059e68111a79c9188595f84d56b65d9fef605674250b2b39d9c3ec4f9ecb12c",
+      "changedFiles": [
+        "pcb/PCB1.epcb2",
+        "sch/Schematic1/P1.esch2",
+        "Sense8 Rev B.eprj3"
+      ],
+      "restored": "cd34cfb8ee71b969beebed39df613eaf794b026d3f25edf33c8beebcf8deacac",
+      "counts": {
+        "tracks": 119,
+        "vias": 2,
+        "labels": 14,
+        "wires": 46
+      },
+      "geometryBefore": "160e4bb47f69fd99c473fd01cc333b864f5e6a3ec34c696c3df1bb9642a9e760",
+      "geometryAfter": "160e4bb47f69fd99c473fd01cc333b864f5e6a3ec34c696c3df1bb9642a9e760",
+      "compared": 38,
+      "unexpected": [],
+      "version": "JLCEDA Pro 4.1.128.eafc08c8",
+      "release": "MANUAL_REVIEW",
+      "deviceBefore": "5a1e8d0cb7de361c",
+      "deviceAfter": "5679d1f8bcf2767e",
+      "files": {
+        "BOM.csv": {
+          "bytes": 1792,
+          "sha256": "f7bd30f9dd0dfe03500be3e54a824bdcbc8ce73faaaef53785fa2711d19e05cf"
+        },
+        "PickAndPlace.csv": {
+          "bytes": 6230,
+          "sha256": "9b6a338900639e3b4e1124ed851c3fcfcbe5b8dc6984d79ea4578ce96ae2922d"
+        },
+        "Gerber.zip": {
+          "bytes": 36303,
+          "sha256": "1c098ffef5e0c9a528bdef19271a798f8d31c408985cd90fb6d4302bd60bd89a"
+        }
+      },
+      "gerberLayers": 10
+    }
+  ]
+}

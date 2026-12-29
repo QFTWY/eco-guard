@@ -1,0 +1,194 @@
+{
+  "boundsMM": [
+    [
+      -2,
+      -2
+    ],
+    [
+      40,
+      28
+    ]
+  ],
+  "pixelsPerMM": 80,
+  "layers": {
+    "GTL": {
+      "before": 157,
+      "after": 157,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          1.765295,
+          0.8349900000000001
+        ],
+        [
+          34.61099,
+          23.71
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "b6d8832a623a020ab4261caafa64ce0966c87f25c221d2f391c147c6590bbabe",
+      "afterSHA256": "b6d8832a623a020ab4261caafa64ce0966c87f25c221d2f391c147c6590bbabe"
+    },
+    "GBL": {
+      "before": 31,
+      "after": 31,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          2.3690999999999995,
+          0.8349900000000001
+        ],
+        [
+          34.61099,
+          24.2638
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "8016844ab33a31f3717ee1493ddfc3045d1b63ad8194f7d5e188cd0bfea84895",
+      "afterSHA256": "8016844ab33a31f3717ee1493ddfc3045d1b63ad8194f7d5e188cd0bfea84895"
+    },
+    "GTS": {
+      "before": 49,
+      "after": 49,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          2.3183,
+          0.7841900000000002
+        ],
+        [
+          34.661,
+          23.7608
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "ef295bb32a24394e4145cf8b7c74817030254fe9579fed72b4f78a78444f9935",
+      "afterSHA256": "ef295bb32a24394e4145cf8b7c74817030254fe9579fed72b4f78a78444f9935",
+      "beforeBBoxIntersectionsMM": [],
+      "afterBBoxIntersectionsMM": []
+    },
+    "GBS": {
+      "before": 16,
+      "after": 16,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          2.3183,
+          0.7841900000000002
+        ],
+        [
+          34.661,
+          23.7608
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "94d3183b132cb7e903faa31b7dd7470809056eb1adf345fdf48105ad11120cc4",
+      "afterSHA256": "94d3183b132cb7e903faa31b7dd7470809056eb1adf345fdf48105ad11120cc4"
+    },
+    "GTP": {
+      "before": 37,
+      "after": 37,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          2.36908,
+          0.83515
+        ],
+        [
+          30.05265,
+          18.39382
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "26f9348a59a5ae2db6c87f085106b8eefa2802bef969511ae31b8523f6c604c1",
+      "afterSHA256": "26f9348a59a5ae2db6c87f085106b8eefa2802bef969511ae31b8523f6c604c1",
+      "beforeBBoxIntersectionsMM": [],
+      "afterBBoxIntersectionsMM": []
+    },
+    "GTO": {
+      "before": 426,
+      "after": 426,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          1.8288,
+          -0.94072
+        ],
+        [
+          35.9885,
+          24.46465
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "d04bd15d24675350485984b63fdf12618ba1da665a3b877e7a38cfb851576a35",
+      "afterSHA256": "d04bd15d24675350485984b63fdf12618ba1da665a3b877e7a38cfb851576a35"
+    },
+    "GBO": {
+      "before": 0,
+      "after": 0,
+      "changedPixels": 0,
+      "boundsMM": null,
+      "warnings": [],
+      "beforeSHA256": "52323fd3fadfd8c454a8bde49cebebb2174b2c5814843332a0743c9994f329c6",
+      "afterSHA256": "52323fd3fadfd8c454a8bde49cebebb2174b2c5814843332a0743c9994f329c6"
+    },
+    "GKO": {
+      "before": 4,
+      "after": 4,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          -0.0762,
+          -0.0762
+        ],
+        [
+          38.1762,
+          25.4762
+        ]
+      ],
+      "warnings": [],
+      "beforeSHA256": "7bfa844c492400eb019e35e053f163fdabebb2c202b7d6e9830c34373f3d71c3",
+      "afterSHA256": "7bfa844c492400eb019e35e053f163fdabebb2c202b7d6e9830c34373f3d71c3"
+    },
+    "Through.DRL": {
+      "before": 18,
+      "after": 18,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          2.61899,
+          1.13506
+        ],
+        [
+          34.36102,
+          23.41001
+        ]
+      ],
+      "warnings": [
+        "<unknown>:17 \"G90\": G90 header statement found after end of header"
+      ],
+      "beforeSHA256": "3dd0c1664448a632d8c2e9f4bcf152d2f976ed1a6ba73e8068dda247da2f315f",
+      "afterSHA256": "3dd0c1664448a632d8c2e9f4bcf152d2f976ed1a6ba73e8068dda247da2f315f"
+    },
+    "Via.DRL": {
+      "before": 2,
+      "after": 2,
+      "changedPixels": 0,
+      "boundsMM": [
+        [
+          21.310425,
+          9.974685
+        ],
+        [
+          29.900675,
+          11.730065000000002
+        ]
+      ],
+      "warnings": [
+        "<unknown>:11 \"G90\": G90 header statement found after end of header"
+      ],
+      "beforeSHA256": "fdf40c970a2a9b23cb6e6cf0db693e8f122f7cf83d098645125162cee6514eb5",
+      "afterSHA256": "fdf40c970a2a9b23cb6e6cf0db693e8f122f7cf83d098645125162cee6514eb5"
+    }
+  }
+}
