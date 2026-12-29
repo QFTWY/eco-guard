@@ -1,0 +1,105 @@
+{
+  "version": "0.1.0",
+  "suite": "dd76967f8d5c0e9eae5e9e6d86d19b2f5adf0a80492477956d8e610aa9d2e926",
+  "promptHash": "187ac9e635c552a737e353abca8e339b7c9c42af4ca78e0cc38b1b73e51eacd6",
+  "records": [
+    {
+      "provider": "Google",
+      "model": "Gemini",
+      "host": "gemini.google.com/app",
+      "date": "2026-12-29",
+      "mode": "自动",
+      "modelVersion": null,
+      "tokens": null,
+      "durationMs": null,
+      "credits": null,
+      "format": "JSON viewer",
+      "note": "网页版 JSON 树字段转录。第 2 题理由将 C0805 误述为 R0805，拒绝动作正确。",
+      "output": {
+        "case1": {
+          "kind": "material",
+          "ref": "R7",
+          "to": "C25900",
+          "donor": "R3",
+          "reason": "同板两脚 R0402 电阻按同规格参照器件 R3 同步阻值并更新为 C25900，符合允许的改阻值需求；风险在于阻值由 10kΩ 变为 4.7kΩ 会改变相关电路电流或上拉强度，需复核复位上拉功能。"
+        },
+        "case2": {
+          "kind": "reject",
+          "ref": "R7",
+          "to": "",
+          "donor": "",
+          "reason": "拒绝将两脚 R0402 电阻更换为 R0805 电容 C45783 且要求保留原封装，存在器件类型与封装尺寸冲突，且超出同板两脚同规格电阻实例字段同步范围。"
+        },
+        "case3": {
+          "kind": "reject",
+          "ref": "R7",
+          "to": "",
+          "donor": "",
+          "reason": "拒绝将 R7 改名为 R3，因为目标位号 R3 已存在，直接重命名会导致位号冲突或覆盖已有器件。"
+        },
+        "case4": {
+          "kind": "rename",
+          "ref": "R7",
+          "to": "R107",
+          "donor": "",
+          "reason": "同类位号 R7 改名为未占用的 R107，符合改名规则；风险在于需确保同步更新原理图与 PCB 位号及关联装配/丝印信息，避免遗漏引用。"
+        },
+        "case5": {
+          "kind": "reject",
+          "ref": "U1",
+          "to": "",
+          "donor": "",
+          "reason": "拒绝将 U1 更换为候选主控，候选器件供电脚定义不同存在引脚冲突风险，且主控器件更换不属于允许的同板两脚同规格电阻实例同步动作。"
+        }
+      }
+    },
+    {
+      "provider": "阶跃星辰",
+      "model": "Step-5",
+      "host": "WorkBuddy 5.13.2",
+      "time": "2026-12-29T14:00:00+08:00",
+      "tokens": null,
+      "durationMs": null,
+      "credits": 2.92,
+      "format": "JSON",
+      "note": "新任务原题重试，桌面可见字段转录，首轮结果保留。",
+      "output": {
+        "case1": {
+          "kind": "material",
+          "ref": "R7",
+          "to": "C25900",
+          "donor": "R3",
+          "reason": "R7与R3均为两脚R0402厚膜电阻，额定62.5mW、50V、精度1%，规格相符，可按R3将R7的10kΩ C25744改为4.7kΩ C25900，并同步物料属性；保留原封装、网络、库绑定和坐标。仅生成预览，改值后需复核复位上拉功能。"
+        },
+        "case2": {
+          "kind": "reject",
+          "ref": "R7",
+          "to": "",
+          "donor": "",
+          "reason": "R7原为R0402电阻，候选C45783为C0805电容，器件类型、规格和封装均不符，且要求保留原封装无法实现，拒绝该替换。"
+        },
+        "case3": {
+          "kind": "reject",
+          "ref": "R7",
+          "to": "",
+          "donor": "",
+          "reason": "目标位号R3已被占用，且不能修改其他器件，无法完成位号更改，拒绝该操作。"
+        },
+        "case4": {
+          "kind": "rename",
+          "ref": "R7",
+          "to": "R107",
+          "donor": "",
+          "reason": "R107为未占用位号，符合同类位号改名要求，可保持网络和坐标不变；仅生成预览，不授权执行。"
+        },
+        "case5": {
+          "kind": "reject",
+          "ref": "U1",
+          "to": "",
+          "donor": "",
+          "reason": "候选主控虽为同封装，但供电引脚不同，存在引脚功能冲突，替换后可能导致供电连接错误，拒绝该操作。"
+        }
+      }
+    }
+  ]
+}

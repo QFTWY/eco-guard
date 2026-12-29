@@ -1,0 +1,146 @@
+[
+  {
+    "provider": "Google",
+    "model": "Gemini",
+    "inputHash": "6a6fb7528e57950c950df047b8af212027991cfe4cf1350a822bd3272b85a7ed",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-59-32-499Z-6bf3fc66",
+    "run": "apply-2026-12-29T06-00-18-389Z-4f586871",
+    "approval": "88ed514ededcaa245ca45ee6d7806bf7dfb0b2560402b7809f212d9c4b8fa413",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T06:02:03.923Z"
+  },
+  {
+    "provider": "阶跃星辰",
+    "model": "Step-5",
+    "inputHash": "7f058efc93dee1636d1dd91fe9b070e8f4d3adf5c2207210746c162fbb2bc928",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T06-02-22-047Z-56ee8424",
+    "run": "apply-2026-12-29T06-03-07-592Z-094e7b17",
+    "approval": "726736ddd9acc100b9744e0bfa48c9878c7b7f5a620e957a4f2a6c540fdc7c70",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T06:04:57.602Z"
+  },
+  {
+    "provider": "openai",
+    "model": "gpt-6.3-astra",
+    "inputHash": "bfa8f7a343fed616d2258fb5c1207e44b4881495f32233b1e98ae8bffb433595",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T06-04-01-714Z-156a25aa",
+    "run": "apply-2026-12-29T06-04-49-022Z-0dafab64",
+    "approval": "5b85e5dd921aee80fa4b7a610096f3726fc342b3f23e0560e7ea97be801f5c0d",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T06:06:36.372Z"
+  }
+]
