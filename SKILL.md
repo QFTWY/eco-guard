@@ -1,9 +1,13 @@
 ---
 name: eco-guard
-description: 使用嘉立创 EDA 专业版 CLI 审计 .eprj3 工程，解析单器件改版意图，执行同规格电阻实例换料或位号变更的预览、经确认的副本复验、制造资料对照与恢复。
+description: 使用嘉立创 EDA 专业版 CLI 审计 .eprj3 工程，解析单器件改版意图，执行固定 Sense8 库换型、同规格电阻实例换料或位号变更的预览、经确认的副本复验、制造资料对照与恢复。
 ---
 
 以本技能目录下的 eco.mjs 为入口，Node.js 20+。所有命令在独立工作目录执行，例子中把 $ECO 替换为 eco.mjs 的绝对路径。仅做意图提取时不需要 EDA。
+
+## Sense8 固定工程
+
+仅对随套件交付的原始 Sense8 Rev B，明确要求 U1 换为 C31540447 或 J2 换为 C7473083 时，分别用 examples/mcu.json 或 examples/connector.json 预览，按下文确认和执行。不要让语言模型自行构造 swap 指令。检查目标库绑定、过孔、走线、短线和丝印差异。详情见 docs/sense8.md。
 
 ## 从中文需求生成提案
 

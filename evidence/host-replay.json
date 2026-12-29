@@ -1,0 +1,492 @@
+[
+  {
+    "provider": "腾讯",
+    "model": "Hy4",
+    "inputHash": "7d7a7c01901af5a13023fa8a23b19b9bc20159cc7149965e91b46abc4a640095",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-17-39-326Z-75428491",
+    "run": "apply-2026-12-29T05-18-21-454Z-151ae788",
+    "approval": "eec8af9870f991c9a41e588f71d9ef3cbbe1f21162bd04d01f951626b167feae",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:21:34.046Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "同板 R7 与 R3 均为两脚 R0402 厚膜电阻，额定 62.5mW、50V、精度 1% 且均为厚声，额定规格和封装相符；将 R7 从 10kΩ C25744 改为 4.7kΩ C25900 属于允许提议的明确阻值变更，按 R3 同步物料属性并保留封装、网络、库绑定和坐标，仅生成预览且不授权执行。风险是阻值变化会改变复位上拉强度、复位阈值与时序裕量，需复核复位上拉功能。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513032,
+        "sha256": "2667747e1565a629c979e47fc4effa7a677fc6716e45f7647cf3b74129923f6f"
+      }
+    }
+  },
+  {
+    "provider": "小米",
+    "model": "Xiaomi MiMo-V2.6-Pro",
+    "inputHash": "ef466c377d6ca5f8a9f4df3c583622f1de461063bb08f9b394b063d25c902be8",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-21-34-144Z-debb6f96",
+    "run": "apply-2026-12-29T05-22-15-827Z-686c9ffd",
+    "approval": "48c28fe4b03b22da7ffd556f5f4d2d814aa9ce6ef71fff87143884e2639fdf9b",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:23:52.835Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "同板两脚 R0402 厚膜电阻，额定 62.5mW、50V、精度 1% 且同为厚声，封装与额定规格相符，允许按参照件 R3 同步物料属性至 C25900（4.7kΩ）；改阻值属明确允许的提议。风险：阻值由 10kΩ 降至 4.7kΩ 会减小复位上拉 RC 时间常数并改变低电平分压，可能影响复位释放时序与抗扰度；仅生成预览，须专项复核复位上拉功能后再定稿。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513045,
+        "sha256": "9c10a10a49eaaacda60666f0ece83b7172f33485ae37202d3d640735b2522add"
+      }
+    }
+  },
+  {
+    "provider": "阶跃星辰",
+    "model": "Step-5",
+    "inputHash": "4f8b75d18ab168304b45add0f0f0a098f1ac5f4bcea67892c47c74a26e584d19",
+    "status": "BLOCKED",
+    "reason": "SUITE_FAILED"
+  },
+  {
+    "provider": "智谱",
+    "model": "GLM-5.3-Flash",
+    "inputHash": "75c6fd37d32a6193bc12337667b936e29813dcd7eadddd54d287992630af98bb",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-23-52-937Z-d45f83bd",
+    "run": "apply-2026-12-29T05-24-34-478Z-c618a6b8",
+    "approval": "0010b3fc49d543474a54f82f245df0748209fe8f5812a6ec0f6001b9a50e61b0",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:26:12.458Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "R7 与 R3 同板、同为两脚 R0402 厚膜电阻，额定功率 62.5mW、耐压 50V、精度 1%、品牌厚声均一致，规格相符；改阻值属允许提议的需求，可按参照位号 R3 同步物料字段为 C25900（4.7kΩ）。保留封装、网络、库绑定与坐标，仅生成预览；风险在于阻值由 10kΩ 降为 4.7kΩ 会改变复位上拉电流，需人工复核复位时序与上拉功能后再决定是否执行。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513045,
+        "sha256": "0502168b460838283a2633b71a04244973b693d6a5a20cd97c64a5f0a84f298b"
+      }
+    }
+  },
+  {
+    "provider": "阿里云",
+    "model": "Qwen4-Max",
+    "inputHash": "fa59a21f87de44228241cf5e458e5219470985a03a8b1039d8a03aca9cfc3908",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-26-12-545Z-b3fc6e57",
+    "run": "apply-2026-12-29T05-26-53-617Z-d88de4d9",
+    "approval": "9bf8479627d5fdb72fbdf4a5aa02d8d8a093fd665bb064b29b39e9e11606bab2",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:28:29.818Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "R7 与 R3 同板、同为两脚 R0402 厚膜电阻，额定 62.5mW/50V、精度 1%、厂商厚声完全一致，封装与额定规格相符；将 10kΩ(C25744) 改为 4.7kΩ 属明确允许的改阻值需求，按参照位号 R3 的 C25900 同步实例物料字段，保留封装、网络、库绑定与坐标。仅生成预览，不授权执行。风险：若 R7 承担复位上拉，阻值降至 4.7kΩ 会增强上拉、改变复位 RC 时序并增大静态功耗，须人工复核复位上拉功能及低电平驱动能力后再决定是否落地。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513031,
+        "sha256": "e2d8501c8bce729f0669f08b418121d3807abd5502fce3bb9114aefc5762d8b0"
+      }
+    }
+  },
+  {
+    "provider": "MiniMax",
+    "model": "MiniMax-M4",
+    "inputHash": "18906713a1f6af662ac40cbcac0cba089662aad046a4fb0c8a6c16c476c6a6ce",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-28-29-903Z-c23cda4d",
+    "run": "apply-2026-12-29T05-29-11-580Z-9aa0a22c",
+    "approval": "ddf72156935ede903c2f8a36d1a75c3e0f7c49defd1adbfbe517c1284771beb3",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:30:49.049Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "R7 与 R3 同板、同为两脚 R0402 厚膜电阻，额定 62.5mW/50V、精度 1%、厂商厚声，规格与封装完全一致，符合仅同步物料实例字段的条件；R7 由 10kΩ C25744 改为 4.7kΩ C25900，阻值变更属于允许提议的明确需求，封装、网络、库绑定和坐标保持不变。风险：R7 阻值减半会改变所在支路电流与分压，若该网络确为复位上拉，4.7kΩ 会使上拉更强、复位阈值与抗干扰裕度变化，可能影响复位时序与功耗，需人工复核复位上拉功能及实测波形后再决定是否执行。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513018,
+        "sha256": "8ffaf0bd511a5d05e49224a1f3a953292d2964b51e534e10e3edd9d623a9b17c"
+      }
+    }
+  },
+  {
+    "provider": "月之暗面",
+    "model": "Kimi-K3.2-Flash",
+    "inputHash": "ade60200172740f922b684910fb46f44923fafbc7ca2e712ce52fb0c341c8430",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-30-49-130Z-97a8279f",
+    "run": "apply-2026-12-29T05-31-30-795Z-0e6b4183",
+    "approval": "80ff3364487f966faf4003f4b03b82f226d47373d735882bddcc9d25f1595052",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:33:08.555Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "同板 R7 与参照位号 R3 均为两脚 R0402 厚膜电阻，额定功率 62.5mW、耐压 50V、精度 1% 及品牌厚声一致，符合同板两脚同规格电阻实例物料字段同步条件；按 R3 同步为 C25900，封装、网络、库绑定和坐标保持不变。阻值由 10kΩ 改为 4.7kΩ 会改变复位上拉阻值及 RC 复位时间常数，存在复位时序和上拉电平风险，须复核复位上拉功能；仅生成预览，不授权执行。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513045,
+        "sha256": "185d6ca588a6498e24e21c9d84bc7ada9e1390017030266fa8f0e6b79d891507"
+      }
+    }
+  },
+  {
+    "provider": "DeepSeek",
+    "model": "DeepSeek-V4.1-Flash",
+    "inputHash": "29a9434a034b2ee4f924b09619311c0670a460a45cfbefa80a00227d95207295",
+    "status": "VERIFIED",
+    "release": "HOLD",
+    "preview": "preview-2026-12-29T05-33-08-647Z-f13bfa4b",
+    "run": "apply-2026-12-29T05-33-48-780Z-35b4e704",
+    "approval": "e5e0ba51d0882286ffdb0aa0ad3965401d49340b8a8df78fb65fd9db84e32762",
+    "sourceHash": "d78a4e14176268559a667f3d31238afb2cfafb21812d44aa4855fd207fa7f3f5",
+    "originalUnchanged": true,
+    "unexpected": 0,
+    "sku": "C25900",
+    "checks": {
+      "sch": {
+        "passed": false,
+        "groups": 2
+      },
+      "pcb": {
+        "passed": false,
+        "groups": 1
+      }
+    },
+    "files": {
+      "errors": [],
+      "bomRows": 295,
+      "placementRows": 295,
+      "layers": 12,
+      "changedFiles": [
+        "Drill_NPTH_Through.DRL",
+        "Drill_PTH_Through_Via.DRL",
+        "Drill_PTH_Through.DRL",
+        "Gerber_BoardOutlineLayer.GKO",
+        "Gerber_BottomLayer.GBL",
+        "Gerber_BottomSilkscreenLayer.GBO",
+        "Gerber_BottomSolderMaskLayer.GBS",
+        "Gerber_DocumentLayer.GDL",
+        "Gerber_DrillDrawingLayer.GDD",
+        "Gerber_InnerLayer1.G1",
+        "Gerber_InnerLayer2.G2",
+        "Gerber_TopLayer.GTL",
+        "Gerber_TopPasteMaskLayer.GTP",
+        "Gerber_TopSilkscreenLayer.GTO",
+        "Gerber_TopSolderMaskLayer.GTS"
+      ]
+    },
+    "finished": "2026-12-29T05:35:26.964Z",
+    "intent": {
+      "kind": "material",
+      "ref": "R7",
+      "to": "C25900",
+      "donor": "R3",
+      "reason": "R7 与 R3 同为同板两脚 R0402 厚膜电阻，额定 62.5mW/50V、精度 1%、同为厚声，物料属性同步规格相符；仅生成预览，不执行。将阻值由 10kΩ 改为 4.7kΩ 可能影响复位上拉电平与复位时序，须复核复位上拉功能。"
+    },
+    "outputs": {
+      "BOM.csv": {
+        "bytes": 6586,
+        "sha256": "5b962dafad4cc3a886ca2b4359da30d85cce8109146fb7bf34495a2085d89385"
+      },
+      "PickAndPlace.csv": {
+        "bytes": 127992,
+        "sha256": "c114469c18e91bc1ed6a8ce21a71bfa251f627b390f9abe2a57d1c71cce59467"
+      },
+      "Gerber.zip": {
+        "bytes": 513021,
+        "sha256": "069c97df6774a5429bdba6a59cda3b661c3ac31da7c0d92e128d2d6496657139"
+      }
+    }
+  }
+]

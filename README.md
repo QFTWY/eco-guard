@@ -6,6 +6,14 @@
 
 **为什么需要重开？** 在嘉立创 EDA 4.1.128 的实测中，一次性修改制造商型号和供应商料号后，R7 的制造商型号已变，供应商料号却为空。分两步写、立即回读、重开并核查导出 BOM 后，R7 的新料号为 `C25900`。[写入对照](evidence/sku-regression.json) · [完整改版记录](evidence/material.json) · [目标验收表](docs/acceptance.md)
 
+## 0.2.0 实测重点
+
+- 自建 [Sense8 Rev B](docs/sense8.md)。U1 从 ATtiny45V 升级至 ATtiny85，J2 在两款四针 PH 连接器之间换型。两组分别重新绑定库器件、同步 PCB、重开、导出和恢复。[换型记录](evidence/sense8.json)
+- 两组各核对 119 段走线、2 个过孔、14 个位号、46 根原理图短线。仅 U1 允许 8 根指定短线的引脚端改变。额外渲染 [MCU](evidence/mcu-layers.json) 和 [连接器](evidence/connector-layers.json) 导出的 8 个生产图层和 2 个钻孔文件。
+- [模型横评](docs/workbuddy.md) 覆盖 9 家。提取 JSON 后，8 家通过全部五条分类测试。Step-5 误拒绝了允许的改名。执行 `node eco.mjs matrix` 可离线复核。
+
+![从 Sense8 制造文件生成的板图](evidence/sense8.png)
+
 ## 快速复现
 
 1. 安装 [Node.js](https://nodejs.org/) 20 或以上和[嘉立创 EDA 专业版桌面客户端](https://lceda.cn/page/download)。本次验证为 Windows、Node 24.15.0、JLCEDA Pro 4.1.128.eafc08c8。启动过客户端并完成初始设置。命令行需能找到 lceda-pro，或设置 LCEDA_BIN 为可执行文件绝对路径。版本门槛为 4.1.118，实际接口缺失会停止。
@@ -21,6 +29,13 @@ node eco.mjs demo --fixture rename
 ```
 
 每次显示新的 RUN 和 REPORT 路径。打开 report.html 查看本次结果。演示既不读取 evidence 下的历史结果，也不需要模型凭据。默认演示仅对哈希锁定的公开样板运行固定回归用例，不接受外部变更参数。模型接入测试见下文。
+
+本地套件另附独立的 Sense8 目录。将它和 eco-guard 并列放置，单独下载源码时须另备样板。样板原件与完整本地日志不放入公开源码。两个命令会各自建立副本并实际调用客户端。未获取样板时请先使用上面的公开徽章案例。
+
+```powershell
+node eco.mjs demo --fixture mcu
+node eco.mjs demo --fixture connector
+```
 
 ## 真实测试案例
 
@@ -40,7 +55,9 @@ node eco.mjs demo --fixture rename
 
 将整个项目文件夹作为 `eco-guard` 技能目录，保留 [SKILL.md](SKILL.md)、agents、lib、schema、examples 和根目录执行器。Codex 可把文件夹放入个人 skills 目录后重新加载，或在本项目中明确指向 SKILL.md。示例提示词见 [固定用例](examples/cases.json)。宿主只输出 JSON 提案，不接触写回函数。
 
-本版已实测 **1 家厂商**，OpenAI，通过已登录的 Codex CLI 0.177.4 调用 `gpt-6.3-astra`。模型名称来自本机宿主日志。5 条逐条测试和 5 条同组批处理均通过，仅计一次。模型回复、参数、耗时、宿主报告的 token 在 [逐条记录](evidence/model-single.json) 和 [批量记录](evidence/model-batch.json)。订阅宿主没有给出逐次账单，cost 为 null。最初规格不完整时模型拒绝换料，保留[首轮记录](evidence/initial-refusal.json)。模型输出曾实际进入[预览](evidence/model-preview.json)和[写后复验](evidence/model-apply.json)。
+此次固定批次共有 **9 家厂商、45 条分类，44 条符合期望**。两家回答需要提取 Markdown 代码块。严格格式与五题全对同时满足的有 6 家。WorkBuddy 使用宿主菜单指定模型，回答按字段转录，部分参数与 token 未知。[记录](evidence/workbuddy.json) · [真实工程回放说明](docs/workbuddy.md)。不把宿主测试等同于官方 API 直连。
+
+OpenAI 通过已登录的 Codex CLI 0.177.4 调用 `gpt-6.3-astra`。模型名称来自本机宿主日志。5 条逐条测试和 5 条同组批处理均通过，仅计一次。模型回复、参数、耗时、宿主报告的 token 在 [逐条记录](evidence/model-single.json) 和 [批量记录](evidence/model-batch.json)。订阅宿主没有给出逐次账单，cost 为 null。最初规格不完整时模型拒绝换料，保留[首轮记录](evidence/initial-refusal.json)。模型输出曾实际进入[预览](evidence/model-preview.json)和[写后复验](evidence/model-apply.json)。
 
 ```powershell
 codex --version
@@ -76,6 +93,6 @@ node eco.mjs restore --run "APPLY_DIR" --dest "D:/boards/A-restored"
 
 ## 适用边界
 
-支持单原理图、单 PCB 的位号变更和同页同封装两脚贴片电阻物料属性更新。其他场景优先 inventory。跨板、不同封装、无可靠引脚证据、缺料号或位号歧义不自动改。静态辅助比较可运行 `node eco.mjs compare --spec examples/pins.json` 和 `node eco.mjs compare --spec examples/pins-conflict.json`。前者仅 REVIEW，后者拒绝。二者为教学数据，不计入真实工程数。
+除限定的 Sense8 换型外，支持单原理图、单 PCB 的位号变更和同页同封装两脚贴片电阻物料属性更新。其他场景优先 inventory。跨板、不同封装、无可靠引脚证据、缺料号或位号歧义不自动改。静态辅助比较可运行 `node eco.mjs compare --spec examples/pins.json` 和 `node eco.mjs compare --spec examples/pins-conflict.json`。前者仅 REVIEW，后者拒绝。二者为教学数据，不计入真实工程数。
 
 本工具核对受检器件、网表、位置、规则结果及导出表。原理图检查使用 SCH_Drc，PCB 检查使用 PCB_Drc。Gerber 校验覆盖压缩包、可识别图层及文件摘要，不证明铜箔几何等价。暂不提供全库换型、实时库存、固件和电路仿真保证。更多说明见[验收表](docs/acceptance.md)与[视频简介](docs/video.md)。

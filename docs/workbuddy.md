@@ -16,6 +16,10 @@
 
 合计 9 家、44/45 条，8 家提取 JSON 后全部符合动作预期。6 家同时满足无代码块和全对。格式以宿主可见回答为准。每条核对 Schema、kind、ref、to、donor，reason 另做人工阅读。不同于直连 API，桌面端只有可见回答。记录为字段转录，保留理由、模型名、积分和能取得的时长，缺失 token 与时间为 null。未取得服务端原始响应或完整采样参数，不据此宣称九家官方接口直连。既定首选清单中的豆包、Gemini、Claude 未测，小米和阶跃星辰列为补充。十家全通过目标仍待补测。
 
+## 在真实工程执行首条提案
+
+[独立运行摘要](../evidence/host-replay.json)记录了本轮七份通过批次的 WorkBuddy 提案和一份拦截。每家分别从同一哈希的公开徽章建立副本，重新调用原生 EDA。七次预览、批准摘要校验、写回和重开均成功，导出 BOM 读回 C25900，非预期字段为零，源目录未变。公共徽章仍为 HOLD。OpenAI 的[独立执行](../evidence/model-apply.json)来自原有逐条测试，未作为第八次 WorkBuddy 回放。
+
 ## 复核与复跑
 
 - `node eco.mjs matrix` 对照 [WorkBuddy 转录](../evidence/workbuddy.json) 和 [Codex 批量结果](../evidence/model-batch.json) 重新判定，不联网。丢案例和额外字段均拒绝。
