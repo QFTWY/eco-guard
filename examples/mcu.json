@@ -1,0 +1,1 @@
+{"kind":"swap","ref":"U1","to":"C31540447","donor":"","reason":"3.3V、1MHz 条件下从 ATtiny45V 换成 ATtiny85，保留引脚网络与 PCB 位置。"}
