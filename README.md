@@ -6,7 +6,9 @@
 
 **为什么需要重开？** 在嘉立创 EDA 4.1.128 的实测中，一次性修改制造商型号和供应商料号后，R7 的制造商型号已变，供应商料号却为空。分两步写、立即回读、重开并核查导出 BOM 后，R7 的新料号为 `C25900`。[写入对照](evidence/sku-regression.json) · [完整改版记录](evidence/material.json) · [目标验收表](docs/acceptance.md)
 
-[下载 98 秒演示视频](https://raw.githubusercontent.com/QFTWY/eco-guard/main/docs/demo.mp4) · [分段简介](docs/video.md) · [自动测试](https://github.com/QFTWY/eco-guard/actions)
+[下载 72 秒竖屏演示（MP4）](https://raw.githubusercontent.com/QFTWY/eco-guard/main/docs/demo.mp4) · [分段简介](docs/video.md) · [自动测试](https://github.com/QFTWY/eco-guard/actions)
+
+**同样是 SOIC-8，换完主控，八个脚怎么全断了？** 视频从 Sense8 的换型故障讲起。00:20 放大看线头与新符号间的空隙，00:44 重开工程核对 BOM，01:00 查看按 Gerber 和贴片坐标制作的 3D 示意。对话与断点为复现，板卡尚未打样。
 
 ## 0.2.0 实测重点
 

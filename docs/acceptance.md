@@ -22,7 +22,7 @@
 | 多板 | 跨文档列出位号，禁止在归属不明的板上写入 | 公开 [RA6E2](https://github.com/easyeda/easyeda-viewer/tree/6afb7258e8e46bd636240e8113a48a883f9488f8/samples/RA6E2-eprj3) 两张普通原理图页和四份 PCB 清点成功，不计入正向写回。[结果](../evidence/inventory.json) |
 | 引脚、尺寸、电压域 | 对输入的两份规格逐脚检查 | 静态证据比对拦截信号交换和电压冲突。Sense8 上核对固定器件、真实封装 ID、功能脚与引脚网络，未做通用电气仿真 |
 | 离线回归 | Node 内置测试全部通过 | 53/53，含过期审批、丢料号、单侧漏改、越界改动、篡改、恢复防覆盖 |
-| 发布 | 赛期新建公开 GitHub 仓库、保留连续开发记录、演示视频与话题 | [公开仓库](https://github.com/QFTWY/eco-guard)保留分阶段提交。[视频与简介](video.md)提供实际日志回放与复验命令 |
+| 发布 | 赛期新建公开 GitHub 仓库、保留连续开发记录、演示视频与话题 | [公开仓库](https://github.com/QFTWY/eco-guard)保留分阶段提交。[72 秒竖屏演示与时间轴](video.md)展示断线修复、重开复验和 3D 示意 |
 
 ## 为什么四层徽章的制造状态仍为 HOLD
 
